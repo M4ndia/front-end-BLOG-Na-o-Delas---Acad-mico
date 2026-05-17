@@ -25,3 +25,5 @@ Aplicar conceitos de desenvolvimento front-end, responsividade e manipulação d
 📚 Status do projeto
 
 Em desenvolvimento 🚧
+
+nacaodelas.netlify.app
