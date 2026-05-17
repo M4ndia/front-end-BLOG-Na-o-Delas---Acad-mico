@@ -1,0 +1,635 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #111111;
+    color: white;
+    font-family: "Poppins", sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:30px 8%;
+}
+
+/*Logo NAÇÃO DELAS*/
+.logo h1 {
+    font-size: 1.7rem;
+    font-family: 'Playfair Display', serif;
+}
+
+/*logo - cor do span DELAS*/
+.logo span {
+    color: #c8102e
+}
+
+/*subtítulo da logo - Por amor..*/
+.logo p {
+    margin-top: 5px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.8rem;
+}
+
+/*Menu*/
+.menu ul {
+   display: flex;
+   gap: 35px;
+   list-style: none;
+}
+
+/*cor do menu*/
+.menu a{
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/*efeito ao passar o mouse*/
+.menu a:hover {
+    color: #c8102e;
+}
+ 
+/* fundo do banner*/
+.hero {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    background:
+    linear-gradient(
+        to right,
+        rgba(0,0,0,0.88),
+        rgba(0,0,0,0.35)
+    ),
+    url('../img/banner_flamengo.jpg.PNG');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content small {
+
+    color: #c8102e;
+
+    letter-spacing: 3px;
+
+    font-size: 0.9rem;
+}
+
+/*titulo gigante (mais que...*/
+.hero-content h2{
+    font-size: 4.5rem;
+    line-height: 0.95;
+    margin-top: 25px;
+    font-family: 'Playfair Display', serif;
+}
+
+.hero-content span{
+    
+     color: #c8102e;
+
+}
+
+.hero-content p {
+
+    margin-top: 25px;
+
+    color: rgba(255, 255, 255, 0.75);
+
+    line-height: 1.8;
+
+    max-width: 500px;
+}
+
+/*botão*/
+
+.btn {
+
+    display: inline-block;
+
+    margin-top: 35px;
+
+    padding: 12px 30px;
+
+    background: #c8102e;
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 16px 38px;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+
+    background: #a50d26;
+
+/*mover o botão LEIA MAIS para cima quando passar o mouse*/
+
+    transform: translateY(-30px);
+
+}
+
+/*Noticias*/
+.news {
+    padding: 100px 8%;
+    background: #111111;
+}
+
+/*titulo últimas noticias*/
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+/*cor do titulo últimas noticias*/
+.section-title h2 {
+    color: #c8102e;
+}
+
+/*titulo "ver todas "*/
+.section-title a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.section-title a:hover {
+    color: #c8102e;
+}
+
+/*card de notícias*/
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/*cards individuais em conjunto*/
+.card{
+    background: #1a1a1a;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/*efeito ao passar o mouse no card*/
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/*imagem do card*/
+.card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+/*dentro do card*/ 
+.card-content {
+    padding: 25px;
+}
+
+/* as tags noticias, elenco e torcida dentro do card*/
+.tag {
+    color: #c8102e;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+
+/*os titulos dentro dos cards*/
+.card-content h3 {
+    margin-top: 15px;
+    line-height: 1.5;
+    font-size: 1.1rem;
+}
+
+/* as datas dentro dos cards*/
+.card-content p
+{
+    margin-top: 20px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.85rem;
+}
+
+/*seção estilo rubro negro*/
+.style-section {
+
+    padding: 100px 8%;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+    background: #0d0d0d;
+}
+
+/*lado esquerdo*/
+.style-left small{
+    color: #c8102e;
+    letter-spacing: 3px;  
+}
+
+/*titulo ESTILO RUBRO-NEGRO*/
+.style-left h2{
+    margin-top: 20px;
+    font-size: 3rem;
+    line-height: 1.1;
+    font-family: 'Playfair Display', serif;
+}
+
+/*cor RUBRO-NEGRO - SPAN*/
+.style-left span{
+    color: #c8102e;
+}
+
+/*texto - futebol também...*/
+.style-left p{
+    margin-top: 25px;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.8;
+    max-width: 500px;
+}
+
+/*A imagem grande*/
+.style-left img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    margin-top: 40px;
+}
+
+/*os mini posts do lado direito*/
+.style-right{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+/*mini posts*/
+.mini-post{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+/*img dentro dos mini post*/
+.mini-post img{
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+}
+
+/*cor do texto do mini post*/
+.mini-post small{
+    color: #c0102e;
+    letter-spacing: 2px;
+}
+
+/*titulo*/
+.mini-post h3{
+    margin-top: 10px;
+    line-height: 1.5;
+    font-size: 1rem;
+}
+
+/*link leia mais*/
+.mini-post a{
+    display: inline-block;
+    margin-top: 15px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/*efeito ao passar o mouse no link leia mais*/
+.mini-post a:hover{
+    color: #c8102e;
+}
+
+/*informativos*/
+.newsletter{
+    padding: 100px 8%;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+    background: #111111;
+}
+
+/*lado esquerdo do informativo*/
+.newsletter h2{
+    font-size: 3rem;
+    line-height: 1.1;
+    font-family: 'Playfair Display', serif;
+}
+
+/*o texto do informativo*/
+.newsletter p{
+    margin-top: 25px;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.8;
+    max-width: 500px;
+}
+
+form{
+    margin-top: 35px;
+    display: flex;
+    gap: 15px;
+}
+
+/*o input do form - Seu email*/
+form input{
+    flex: 1;
+    height: 55px;
+    border: none;
+    outline: none;
+    padding: 0 20px;
+    background: #1a1a1a;
+    color: white;
+    font-size: 1rem;
+}
+
+/*botão do form - CADASTRAR*/
+form button{
+    width: 180px;
+    border: none;
+    background: #c8102e;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover{
+    background: #a50d26;
+}
+
+/* lado esquerdo do informativo - INSTAGRAM*/
+.newsletter-right h2{
+    font-size: 2rem;
+    margin-bottom: 30px;
+    font-family: Playfair Display, serif;
+}
+
+/*grid do instagram*/
+.instagram-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/*imagens do instagram*/
+.instagram-grid img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+/*efeito ao passar o mouse nas imagens do instagram*/
+.instagram-grid img:hover{
+    transform: scale(1.03);
+}
+
+/*rodapé*/
+.footer{
+    padding: 60px 8%;
+    text-align: center;
+    background: #0a0a0a;
+}
+
+/*titulo do rodapé*/
+.footer h2{
+    font-size: 2.5rem;
+    font-family: 'Playfair Display', serif;
+}
+
+/*texto do rodapé o flamengo visto...*/
+.footer p{
+    margin-top: 15px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/*responsividade*/ 
+@media (max-width: 992px) {
+    .hero-content h2 {
+        font-size: 4rem;
+    }
+    .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .style-section {
+        grid-template-columns: 1fr;
+    }
+    .newsletter {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 768px) {
+    
+    /*menu responsivo*/
+    .menu{
+        display: none;
+    }
+
+    .icons button{
+        display: block;
+    }
+
+    .hero{
+        padding: 120px 7% 80px;
+    }
+    
+    .hero-content h2 {
+        font-size: 3rem;
+    }
+
+    /* grade noticias responsivo*/
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /*titulo da seção responsivo*/
+    .section-title{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    /*mini posts responsivo*/
+    .mini-post img{
+        width: 100px;
+        height: 250px;
+    }
+
+       form{
+        flex-direction: column;
+    }
+
+    form button{
+        width: 100%;
+        height: 55px;
+    }
+ 
+    /*contagem regressiva do jogo*/
+    .jogo-card{
+    background: #111;
+    color: white;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 16px;
+    border-left: 5px solid #c8102e;
+    width: 320px;
+    transition: 0.3s;
+}
+
+.jogo-card:hover{
+    transform: translateY(-5px);
+}
+
+.jogo-card h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.jogo-card p{
+    color: #ccc;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* CARD FLUTUANTE */
+
+.hero{
+    position: relative;
+    margin-bottom: 120px;
+}
+
+.floating-game-card{
+    position: absolute;
+
+    right: 8%;
+    bottom: -80px;
+
+    background: rgba(10,10,10,0.95);
+
+    backdrop-filter: blur(10px);
+
+    padding: 30px;
+
+    width: 320px;
+
+    border-radius: 20px;
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+}
+
+.floating-game-card small{
+    color: #c8102e;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.floating-game-card h2{
+    color: white;
+    font-size: 34px;
+    line-height: 1.2;
+
+    margin: 15px 0;
+}
+
+.floating-game-card span{
+    color: #c8102e;
+}
+
+.floating-game-card p{
+    color: #ccc;
+    margin-bottom: 10px;
+}
+
+#contador{
+    margin-top: 20px;
+
+    color: white;
+
+    font-size: 22px;
+
+    font-weight: bold;
+}
+
+/* MENU MOBILE */
+
+.menu-toggle{
+
+    display: none;
+
+    font-size: 32px;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+/* MOBILE */
+
+@media(max-width: 900px){
+
+    .menu-toggle{
+        display: block;
+    }
+
+    .menu{
+
+        position: absolute;
+
+        top: 100px;
+
+        right: -100%;
+
+        background: rgba(0,0,0,0.95);
+
+        width: 250px;
+
+        padding: 30px;
+
+        border-radius: 20px;
+
+        transition: 0.4s;
+    }
+
+    .menu.active{
+        right: 20px;
+    }
+
+    .menu ul{
+
+        flex-direction: column;
+
+        gap: 20px;
+    }
+
+
+}
+
+}
+
+    
+
+
+    
+
+
