@@ -29,6 +29,11 @@ function atualizarContador(){
 
     const diferenca = dataJogo - agora;
 
+    if (diferenca <= 0) {
+    document.getElementById("contador").innerHTML = "⏳ Jogo encerrado";
+    return;
+}
+
     const dias = Math.floor(diferenca / (1000 * 60 * 60 * 24));
 
     const horas = Math.floor(

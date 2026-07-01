@@ -3,7 +3,7 @@
     padding: 0;
     box-sizing: border-box;
 }
-
+ 
 body {
     background: #111111;
     color: white;
@@ -25,7 +25,7 @@ header {
 
 /*logo - cor do span DELAS*/
 .logo span {
-    color: #c8102e
+    color: #c8102e;
 }
 
 /*subtítulo da logo - Por amor..*/
@@ -44,15 +44,15 @@ header {
 
 /*cor do menu*/
 .menu a{
-    color: white;
+    color: rgb(255, 255, 255);
     text-decoration: none;
     transition: 0.3s;
 }
 
-/*efeito ao passar o mouse*/
 .menu a:hover {
     color: #c8102e;
 }
+
  
 /* fundo do banner*/
 .hero {
@@ -70,6 +70,50 @@ header {
     url('../img/banner_flamengo.jpg.PNG');
     background-size: cover;
     background-position: center;
+    position: relative;
+    margin-bottom: 120px;
+}
+
+.floating-game-card{
+    position: absolute;
+    right: 8%;
+    bottom: -80px;
+    background: rgba(10,10,10,0.95);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    width: 320px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+}
+
+.floating-game-card small{
+    color: #c8102e;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.floating-game-card h2{
+    color: white;
+    font-size: 34px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.floating-game-card span{
+    color: #c8102e;
+}
+
+.floating-game-card p{
+    color: #ccc;
+    margin-bottom: 10px;
+}
+
+#contador{
+    margin-top: 20px;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
 }
 
 .hero-content {
@@ -113,21 +157,12 @@ header {
 /*botão*/
 
 .btn {
-
     display: inline-block;
-
     margin-top: 35px;
-
-    padding: 12px 30px;
-
     background: #c8102e;
-
     color: white;
-
     text-decoration: none;
-
     padding: 16px 38px;
-
     transition: 0.3s;
 }
 
@@ -293,7 +328,7 @@ header {
 
 /*cor do texto do mini post*/
 .mini-post small{
-    color: #c0102e;
+    color: #c8102e;
     letter-spacing: 2px;
 }
 
@@ -444,10 +479,6 @@ form button:hover{
         display: none;
     }
 
-    .icons button{
-        display: block;
-    }
-
     .hero{
         padding: 120px 7% 80px;
     }
@@ -471,7 +502,8 @@ form button:hover{
     /*mini posts responsivo*/
     .mini-post img{
         width: 100px;
-        height: 250px;
+        height: 100px;
+        object-fit: cover;
     }
 
        form{
@@ -482,96 +514,10 @@ form button:hover{
         width: 100%;
         height: 55px;
     }
+
+}
  
-    /*contagem regressiva do jogo*/
-    .jogo-card{
-    background: #111;
-    color: white;
-    padding: 25px;
-    margin: 20px;
-    border-radius: 16px;
-    border-left: 5px solid #c8102e;
-    width: 320px;
-    transition: 0.3s;
-}
-
-.jogo-card:hover{
-    transform: translateY(-5px);
-}
-
-.jogo-card h2{
-    font-size: 30px;
-    margin-bottom: 20px;
-}
-
-.jogo-card p{
-    color: #ccc;
-    font-size: 18px;
-    line-height: 1.6;
-}
-
-/* CARD FLUTUANTE */
-
-.hero{
-    position: relative;
-    margin-bottom: 120px;
-}
-
-.floating-game-card{
-    position: absolute;
-
-    right: 8%;
-    bottom: -80px;
-
-    background: rgba(10,10,10,0.95);
-
-    backdrop-filter: blur(10px);
-
-    padding: 30px;
-
-    width: 320px;
-
-    border-radius: 20px;
-
-    border: 1px solid rgba(255,255,255,0.1);
-
-    box-shadow: 0 0 30px rgba(0,0,0,0.5);
-}
-
-.floating-game-card small{
-    color: #c8102e;
-    letter-spacing: 2px;
-    font-size: 12px;
-}
-
-.floating-game-card h2{
-    color: white;
-    font-size: 34px;
-    line-height: 1.2;
-
-    margin: 15px 0;
-}
-
-.floating-game-card span{
-    color: #c8102e;
-}
-
-.floating-game-card p{
-    color: #ccc;
-    margin-bottom: 10px;
-}
-
-#contador{
-    margin-top: 20px;
-
-    color: white;
-
-    font-size: 22px;
-
-    font-weight: bold;
-}
-
-/* MENU MOBILE */
+    /* MENU MOBILE */
 
 .menu-toggle{
 
@@ -624,6 +570,20 @@ form button:hover{
 
 
 }
+
+@media(max-width: 768px){
+
+    .floating-game-card{
+
+        position: relative;
+
+        right: auto;
+        bottom: auto;
+
+        width: 90%;
+
+        margin: 40px auto 0 auto;
+    }
 
 }
 
